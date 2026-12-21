@@ -8,10 +8,8 @@
 </head>
 
 <body>
-    we did on github.com
     <h1>My profile<h1>
-            <p>Name : Supakiat Burut
-            <p>
+            <p>Name : Supakiat Burut</p>
 
             <p>My hobby</p>
             <ul>
